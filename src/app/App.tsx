@@ -159,10 +159,11 @@ function Footer() {
         <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between text-[14px] text-slate-grey">
           <span className="font-bold text-deep-navy tracking-[0.04em] text-[16px]">CAREVAL Research</span>
           <span>© 2026 CAREVAL Research. All rights reserved.</span>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             <a href="#/resources" className="hover:text-deep-navy transition-colors">Citation Info</a>
             <a href="#/resources" className="hover:text-deep-navy transition-colors">Contact</a>
             <a href="https://momops.org" target="_blank" rel="noopener noreferrer" className="hover:text-deep-navy transition-colors">MomOps</a>
+            <a href="https://buymeacoffee.com/luana.designs" target="_blank" rel="noopener noreferrer" className="hover:text-deep-navy transition-colors">Buy me a coffee</a>
           </div>
         </div>
       </div>
